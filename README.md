@@ -10,7 +10,7 @@ Developed for the CMPE341 Database Design and Management course project.
 | Where | Address |
 |---|---|
 | Local, after `docker compose up` | http://localhost:8080 |
-| Deployed server | http://13.60.255.49/ |
+| Deployed server | http://rentacar-group9.duckdns.org/ (http://13.60.255.49/) |
 
 ## Test accounts
 
