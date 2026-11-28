@@ -10,7 +10,7 @@ Developed for the CMPE341 Database Design and Management course project.
 | Where | Address |
 |---|---|
 | Local, after `docker compose up` | http://localhost:8080 |
-| Deployed server | http://SERVER_PUBLIC_IP/ |
+| Deployed server | http://13.60.255.49/ |
 
 ## Test accounts
 
@@ -81,7 +81,7 @@ docker compose ps          # both services should be "healthy"
 ```
 
 Allow inbound TCP port 80 in the cloud provider's security rules, then open
-`http://SERVER_PUBLIC_IP/`. Do not open the database ports (5432/5433) to the Internet.
+`http://13.60.255.49/`. Do not open the database ports (5432/5433) to the Internet.
 
 ## Tests
 
